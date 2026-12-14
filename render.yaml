@@ -1,5 +1,6 @@
-# Render Blueprint: a free review copy of the Kasawo Yaffe site.
-# In Render: New > Blueprint, pick this repository, then fill in ADMIN_EMAIL and ADMIN_PASSWORD.
+# Render Blueprint for the Kasawo Eyaffe site, with its data in Neon Postgres (project kasawo-eyaffe, branch "main", Frankfurt).
+# In Render: New > Blueprint, pick this repository, then fill in ADMIN_EMAIL, ADMIN_PASSWORD, DB_URL and DB_URL_DIRECT.
+# Never put the Neon connection strings in this file: they hold the database password.
 services:
   - type: web
     name: kasawo-yaffe
@@ -11,17 +12,23 @@ services:
     healthCheckPath: /up
     envVars:
       - key: APP_NAME
-        value: Kasawo Yaffe
+        value: Kasawo Eyaffe
       - key: APP_ENV
         value: staging          # loads the sample businesses; the local test admin is never created
       - key: APP_DEBUG
         value: "false"
       - key: LOG_CHANNEL
         value: stderr
+      - key: APP_KEY
+        generateValue: true     # one stable key, so restarts don't sign everyone out
       - key: DB_CONNECTION
-        value: sqlite
+        value: pgsql
+      - key: DB_URL
+        sync: false             # Neon "main" branch, POOLED connection string (host contains -pooler)
+      - key: DB_URL_DIRECT
+        sync: false             # Neon "main" branch, DIRECT connection string (no -pooler), used for migrations
       - key: SESSION_DRIVER
-        value: file
+        value: database         # sessions survive restarts
       - key: CACHE_STORE
         value: file
       - key: QUEUE_CONNECTION

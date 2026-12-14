@@ -1,18 +1,40 @@
 #!/bin/sh
-# Starts the review copy. Render's free disk is wiped on every restart,
-# so the database is rebuilt with the real content plus sample data each time.
+# Starts the Kasawo Eyaffe site on Render.
+# With DB_URL set (Neon Postgres) the data is permanent: migrations only add what is new, and nothing is ever wiped.
+# Without DB_URL it falls back to a throwaway SQLite file, rebuilt on every start (the old review-copy behaviour).
 set -e
 cd /var/www/html
 
-# A fresh encryption key per start is fine here: nothing is kept between restarts anyway.
-if [ -z "$APP_KEY" ]; then
-    APP_KEY="base64:$(head -c 32 /dev/urandom | base64)"
-    export APP_KEY
-fi
+# Render's generateValue gives a bare base64 key; Laravel expects the "base64:" prefix.
+case "$APP_KEY" in
+    "") APP_KEY="base64:$(head -c 32 /dev/urandom | base64)"
+        echo "APP_KEY not set: using a temporary key, so everyone is signed out on each restart." ;;
+    base64:*) ;;
+    *) APP_KEY="base64:$APP_KEY" ;;
+esac
+export APP_KEY
 
 mkdir -p storage/logs storage/app/public storage/framework/views storage/framework/sessions storage/framework/cache/data bootstrap/cache
-touch database/database.sqlite
-php artisan migrate:fresh --seed --force --no-interaction
+
+if [ "$DB_CONNECTION" = "pgsql" ] && [ -n "$DB_URL" ]; then
+    echo "Database: Neon Postgres (permanent). Running new migrations only."
+    # Use the direct (non-pooled) host for migrations when one is given.
+    if [ -n "$DB_URL_DIRECT" ]; then
+        DB_URL="$DB_URL_DIRECT" php artisan migrate --force --no-interaction
+    else
+        php artisan migrate --force --no-interaction
+    fi
+else
+    echo "WARNING: DB_URL is not set, so this start uses a temporary SQLite database that is erased on restart."
+    export DB_CONNECTION=sqlite
+    unset DB_URL
+    rm -f database/database.sqlite
+    touch database/database.sqlite
+    php artisan migrate --force --no-interaction
+fi
+
+# Load the real content (and sample data outside production) only into an empty database.
+php artisan kasawo:seed-if-empty --no-interaction
 
 # The admin account comes from ADMIN_EMAIL and ADMIN_PASSWORD, set privately in the Render dashboard.
 if [ -n "$ADMIN_EMAIL" ] && [ -n "$ADMIN_PASSWORD" ]; then

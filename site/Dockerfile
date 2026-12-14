@@ -1,4 +1,4 @@
-# Kasawo Yaffe: container for hosting a review copy (Render free plan).
+# Kasawo Eyaffe: container for hosting a review copy (Render free plan).
 # Build: docker build -t kasawo .   Run: docker run -p 8080:10000 kasawo
 
 # 1. CSS and JavaScript
@@ -18,7 +18,10 @@ RUN composer install --no-dev --no-scripts --no-autoloader --prefer-dist --no-in
 
 # 3. The web server
 FROM php:8.4-apache
-RUN docker-php-ext-install opcache \
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends libpq-dev \
+ && rm -rf /var/lib/apt/lists/* \
+ && docker-php-ext-install opcache pdo_pgsql \
  && a2enmod rewrite headers expires \
  && sed -ri 's!/var/www/html!/var/www/html/public!g' /etc/apache2/sites-available/000-default.conf \
  && printf '<Directory /var/www/html/public>\n  AllowOverride All\n</Directory>\n' > /etc/apache2/conf-enabled/kasawo.conf \
