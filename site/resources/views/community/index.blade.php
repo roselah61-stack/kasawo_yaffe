@@ -47,7 +47,7 @@
 
             <aside>
                 <div class="panel" data-reveal="right">
-                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px"><h3 style="margin:0">📌 Notice board</h3><a href="mailto:{{ config('kasawo.email') }}?subject=Notice%20for%20Kasawo%20Yaffe" class="link-arrow" style="font-size:.85rem">Post</a></div>
+                    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px"><h3 style="margin:0">📌 Notice board</h3><a href="mailto:{{ config('kasawo.email') }}?subject=Notice%20for%20Kasawo%20Eyaffe" class="link-arrow" style="font-size:.85rem">Post</a></div>
                     @foreach ($notices as $notice)
                         <div class="notice" @if ($notice->is_urgent) style="border-color:var(--bark)" @endif><b>{{ $notice->icon }} {{ $notice->title }}</b><br><small>{{ $notice->detail }} · {{ $notice->created_at->diffForHumans() }}</small></div>
                     @endforeach
@@ -64,7 +64,7 @@
 
 @include('partials.cta-band', [
     'title' => 'Do you have advice to share?',
-    'text' => 'Teachers, farmers, health workers and business owners: write for Kasawo Yaffe and help your neighbours.',
+    'text' => 'Teachers, farmers, health workers and business owners: write for Kasawo Eyaffe and help your neighbours.',
     'href' => 'mailto:'.config('kasawo.email').'?subject=I%20want%20to%20contribute', 'button' => 'Become a contributor',
 ])
 @endsection

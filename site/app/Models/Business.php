@@ -67,7 +67,7 @@ class Business extends Model
     {
         $n = preg_replace('/\D+/', '', (string) ($this->whatsapp ?: $this->phone));
 
-        return $n ? 'https://wa.me/'.$n.'?text='.rawurlencode("Hello {$this->name}, I found you on Kasawo Yaffe.") : null;
+        return $n ? 'https://wa.me/'.$n.'?text='.rawurlencode("Hello {$this->name}, I found you on Kasawo Eyaffe.") : null;
     }
 
     public function telUrl(): ?string

@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex">
-    <title>Sign in · Kasawo Yaffe Admin</title>
+    <title>Sign in · Kasawo Eyaffe Admin</title>
     <link rel="icon" type="image/svg+xml" href="{{ asset('favicon.svg') }}">
     <link href="https://fonts.bunny.net/css?family=fraunces:400,600,700,700i|inter:400,500,600,700&display=swap" rel="stylesheet">
     @vite(['resources/css/app.css', 'resources/css/admin.css', 'resources/js/app.js'])
@@ -24,7 +24,7 @@
             @csrf
             <span class="eyebrow">Admin</span>
             <h1 style="font-size:2rem">Welcome back</h1>
-            <p class="muted">Sign in to manage Kasawo Yaffe.</p>
+            <p class="muted">Sign in to manage Kasawo Eyaffe.</p>
             @if (session('status'))<div class="notice" style="margin:16px 0">{{ session('status') }}</div>@endif
             <div class="field" style="margin-top:18px">
                 <label for="email">Email</label>

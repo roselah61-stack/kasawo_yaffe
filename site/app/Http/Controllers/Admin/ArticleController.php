@@ -22,7 +22,7 @@ class ArticleController extends Controller
 
     public function create(): View
     {
-        return view('admin.articles.form', ['article' => new Article(['author' => 'Kasawo Yaffe team', 'read_minutes' => 4]), 'topics' => array_keys(CommunityController::TOPICS)]);
+        return view('admin.articles.form', ['article' => new Article(['author' => 'Kasawo Eyaffe team', 'read_minutes' => 4]), 'topics' => array_keys(CommunityController::TOPICS)]);
     }
 
     public function edit(Article $article): View

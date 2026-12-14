@@ -7,7 +7,7 @@
 
 @section('content')
 @php $pct = $goal > 0 ? min(100, round($stats['raised'] / $goal * 100)) : 0; @endphp
-<p class="muted" style="margin-top:-8px">Hello {{ \Illuminate\Support\Str::of(auth()->user()->name)->before(' ') }}, here’s what’s happening on Kasawo Yaffe.</p>
+<p class="muted" style="margin-top:-8px">Hello {{ \Illuminate\Support\Str::of(auth()->user()->name)->before(' ') }}, here’s what’s happening on Kasawo Eyaffe.</p>
 
 <div class="kpis" data-stagger=".08">
     <a href="{{ route('admin.businesses.index', ['status' => 'pending']) }}" class="kpi {{ $stats['pendingBusinesses'] ? 'alert' : '' }}" style="--kpi:#fbefd5">

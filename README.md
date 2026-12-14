@@ -1,6 +1,6 @@
-# Kasawo Yaffe
+# Kasawo Eyaffe
 
-**Kasawo Yaffe** ("our Kasawo") is the online home of Kasawo, Mukono District, Uganda: its history and culture, places to visit, a marketplace for local businesses, community advice, and donations.
+**Kasawo Eyaffe** ("our Kasawo") is the online home of Kasawo, Mukono District, Uganda: its history and culture, places to visit, a marketplace for local businesses, community advice, and donations.
 
 | Folder | What it is |
 |---|---|

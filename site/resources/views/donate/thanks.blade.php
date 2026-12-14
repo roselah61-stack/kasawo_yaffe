@@ -25,7 +25,7 @@
             <p class="muted" style="font-size:.9rem">Once we receive your payment we’ll confirm it{{ $donation->email ? ' by email' : '' }} and add you to our Supporters wall{{ $donation->is_anonymous ? ' as “A friend of Kasawo”' : '' }}.</p>
             <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px">
                 <a href="{{ route('home') }}" class="btn btn-leaf">Back to home</a>
-                <a href="https://wa.me/?text={{ rawurlencode('I just supported Kasawo Yaffe, our community site for Kasawo! Join me: '.route('donate.create')) }}" target="_blank" rel="noopener" class="btn btn-wa">Share on WhatsApp</a>
+                <a href="https://wa.me/?text={{ rawurlencode('I just supported Kasawo Eyaffe, our community site for Kasawo! Join me: '.route('donate.create')) }}" target="_blank" rel="noopener" class="btn btn-wa">Share on WhatsApp</a>
             </div>
         </div>
     </div>

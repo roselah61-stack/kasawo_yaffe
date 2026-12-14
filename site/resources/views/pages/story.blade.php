@@ -69,7 +69,7 @@
     <div class="wrap">
         <div class="sec-head" data-reveal>
             <div><span class="eyebrow">Gallery</span><h2>Then &amp; now</h2></div>
-            <a href="mailto:{{ config('kasawo.email') }}?subject=Photos%20for%20Kasawo%20Yaffe" class="btn btn-primary btn-sm">Share your old photos</a>
+            <a href="mailto:{{ config('kasawo.email') }}?subject=Photos%20for%20Kasawo%20Eyaffe" class="btn btn-primary btn-sm">Share your old photos</a>
         </div>
         <div class="gallery" data-stagger=".07">
             <img class="tall" src="{{ asset('images/sezibwa-front.jpg') }}" alt="Sezibwa Falls" loading="lazy">

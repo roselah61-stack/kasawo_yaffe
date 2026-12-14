@@ -88,7 +88,7 @@ Farmers who group their harvest can fill a whole truck and negotiate as one. Tal
 
 ## 5. List your farm
 
-Put your farm on the **Kasawo Yaffe Marketplace** with clear photos and your WhatsApp number. Buyers searching for fresh pineapples will find you directly.
+Put your farm on the **Kasawo Eyaffe Marketplace** with clear photos and your WhatsApp number. Buyers searching for fresh pineapples will find you directly.
 MD,
             ],
             [

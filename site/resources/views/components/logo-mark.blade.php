@@ -1,6 +1,6 @@
 @props(['size' => 44, 'animate' => false])
-{{-- Kasawo Yaffe mark: mountain under a rising sun, with a river at its foot --}}
-<svg {{ $attributes->merge(['class' => 'ky-mark'.($animate ? ' ky-animate' : '')]) }} width="{{ $size }}" height="{{ $size }}" viewBox="0 0 64 64" role="img" aria-label="Kasawo Yaffe">
+{{-- Kasawo Eyaffe mark: mountain under a rising sun, with a river at its foot --}}
+<svg {{ $attributes->merge(['class' => 'ky-mark'.($animate ? ' ky-animate' : '')]) }} width="{{ $size }}" height="{{ $size }}" viewBox="0 0 64 64" role="img" aria-label="Kasawo Eyaffe">
     <defs>
         <clipPath id="ky-clip-{{ $size }}"><circle cx="32" cy="32" r="30"/></clipPath>
         <linearGradient id="ky-sky-{{ $size }}" x1="0" y1="0" x2="0" y2="1">

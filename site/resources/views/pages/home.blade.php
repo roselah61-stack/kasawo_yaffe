@@ -56,7 +56,7 @@
         <div class="stat"><b data-count="{{ $businessCount }}" data-suffix="+">0</b><span>Local businesses listed</span></div>
         <div class="stat"><b data-count="{{ $placeCount }}">0</b><span>Places to visit nearby</span></div>
         <div class="stat"><b data-count="62" data-suffix=" km">0</b><span>From Kampala by road</span></div>
-        <div class="stat"><b>1 home</b><span>Kasawo Yaffe: our Kasawo</span></div>
+        <div class="stat"><b>1 home</b><span>Kasawo Eyaffe: our Kasawo</span></div>
     </div>
 </section>
 

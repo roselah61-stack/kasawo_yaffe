@@ -10,7 +10,7 @@ class EnsureAdmin
 {
     public function handle(Request $request, Closure $next): Response
     {
-        abort_unless($request->user()?->is_admin, 403, 'This area is for Kasawo Yaffe administrators.');
+        abort_unless($request->user()?->is_admin, 403, 'This area is for Kasawo Eyaffe administrators.');
 
         return $next($request);
     }

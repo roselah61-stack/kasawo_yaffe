@@ -1,6 +1,6 @@
 @extends('layouts.app')
 @section('title', 'Donate')
-@section('description', 'Support Kasawo Yaffe: preserve our heritage, grow tourism and back young entrepreneurs in Kasawo.')
+@section('description', 'Support Kasawo Eyaffe: preserve our heritage, grow tourism and back young entrepreneurs in Kasawo.')
 @section('overlay_header', true)
 
 @php
@@ -166,7 +166,7 @@
     <div class="wrap">
         <div class="center" style="margin-bottom:48px" data-reveal>
             <span class="eyebrow">For companies &amp; organisations</span>
-            <h2>Partner with Kasawo Yaffe</h2>
+            <h2>Partner with Kasawo Eyaffe</h2>
             <p class="lead">Put your brand behind a community. Yearly partnerships come with visibility across the site and a report on what your support achieved.</p>
         </div>
         <div class="plans" data-stagger=".12">

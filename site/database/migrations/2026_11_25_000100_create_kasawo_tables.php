@@ -96,7 +96,7 @@ return new class extends Migration
             $table->string('excerpt');
             $table->longText('body');
             $table->string('image');
-            $table->string('author')->default('Kasawo Yaffe team');
+            $table->string('author')->default('Kasawo Eyaffe team');
             $table->unsignedSmallInteger('read_minutes')->default(4);
             $table->boolean('is_featured')->default(false);
             $table->timestamp('published_at')->nullable();

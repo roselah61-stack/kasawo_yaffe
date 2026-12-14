@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>@hasSection('title')@yield('title') · @endif{{ config('kasawo.name') }}</title>
-    <meta name="description" content="@yield('description', 'Kasawo Yaffe is the home of Kasawo online: our history and culture, places to visit, and the local businesses that keep our community going.')">
+    <meta name="description" content="@yield('description', 'Kasawo Eyaffe is the home of Kasawo online: our history and culture, places to visit, and the local businesses that keep our community going.')">
     <meta property="og:title" content="@yield('title', config('kasawo.name'))">
     <meta property="og:image" content="{{ asset('images/hero-sezibwa.jpg') }}">
     <meta name="theme-color" content="#1f3a2b">

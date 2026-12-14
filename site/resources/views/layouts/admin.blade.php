@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex">
-    <title>@yield('title', 'Dashboard') · Kasawo Yaffe Admin</title>
+    <title>@yield('title', 'Dashboard') · Kasawo Eyaffe Admin</title>
     <link rel="icon" type="image/svg+xml" href="{{ asset('favicon.svg') }}">
     <link rel="preconnect" href="https://fonts.bunny.net">
     <link href="https://fonts.bunny.net/css?family=fraunces:400,600,700,700i|inter:400,500,600,700&display=swap" rel="stylesheet">
@@ -60,7 +60,7 @@
             <div style="display:flex;gap:14px;align-items:center">
                 <button class="icon-btn admin-menu" aria-label="Menu" onclick="document.getElementById('adminSide').classList.toggle('open')">☰</button>
                 <div>
-                    <div class="crumb">Kasawo Yaffe admin</div>
+                    <div class="crumb">Kasawo Eyaffe admin</div>
                     <h1>@yield('title', 'Dashboard')</h1>
                 </div>
             </div>

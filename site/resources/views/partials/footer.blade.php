@@ -36,7 +36,7 @@
             </div>
         </div>
         <div class="foot-bottom">
-            <span>© {{ date('Y') }} Kasawo Yaffe · Webale kujja (thank you for visiting)</span>
+            <span>© {{ date('Y') }} Kasawo Eyaffe · Webale kujja (thank you for visiting)</span>
             <span><a href="{{ asset('images/CREDITS.md') }}">Photo credits</a></span>
         </div>
     </div>

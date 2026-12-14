@@ -1,4 +1,4 @@
-# Kasawo Yaffe
+# Kasawo Eyaffe
 
 The online home of Kasawo, Mukono District: history, tourism, a local business Marketplace, community advice and donations.
 Built with **Laravel 13 + Blade**, plain CSS and JavaScript bundled by Vite, and SQLite (switch to MySQL with `.env` when you go live).

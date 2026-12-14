@@ -1,4 +1,4 @@
-// Shared header/footer for the Kasawo Yaffe mockup
+// Shared header/footer for the Kasawo Eyaffe mockup
 (function () {
   const page = document.body.dataset.page || '';
   const links = [
@@ -13,7 +13,7 @@
   <div class="mock-bar"><b>MOCKUP</b> · Photos are real, freely licensed photos from Buganda and Mukono District, standing in until we have photos of Kasawo. Text and listings are samples.</div>
   <header class="site-header">
     <div class="wrap nav">
-      <a href="index.html" class="logo"><span class="logo-mark">K</span><span>Kasawo <em>Yaffe</em></span></a>
+      <a href="index.html" class="logo"><span class="logo-mark">K</span><span>Kasawo <em>Eyaffe</em></span></a>
       <ul class="nav-links" id="navLinks">
         ${links.map(([h, t, k]) => `<li><a href="${h}" class="${k === page ? 'active' : ''}">${t}</a></li>`).join('')}
       </ul>
@@ -30,7 +30,7 @@
     <div class="wrap">
       <div class="foot-grid">
         <div>
-          <a href="index.html" class="logo"><span class="logo-mark">K</span><span>Kasawo Yaffe</span></a>
+          <a href="index.html" class="logo"><span class="logo-mark">K</span><span>Kasawo Eyaffe</span></a>
           <p>Our home, our story, our people. The online home of Kasawo: its history, places to visit, and the businesses that keep it going.</p>
           <p style="font-size:.85rem">Kasawo, Mukono District · Central Uganda</p>
         </div>
@@ -49,7 +49,7 @@
         </div>
       </div>
       <div class="foot-bottom">
-        <span>© 2026 Kasawo Yaffe · Webale kujja (thank you for visiting)</span>
+        <span>© 2026 Kasawo Eyaffe · Webale kujja (thank you for visiting)</span>
         <span><a href="CREDITS.md">Photo credits</a> · Privacy · Terms</span>
       </div>
     </div>

@@ -319,7 +319,7 @@ select.select { font: inherit; padding: 10px 14px; border-radius: 10px; border: 
 }
 
 /* =========================================================
-   Kasawo Yaffe: components added for the live site
+   Kasawo Eyaffe: components added for the live site
    ========================================================= */
 .logo-word em { font-style: italic; color: var(--bark); }
 .logo-light, .logo-light .logo-word { color: #fff; }

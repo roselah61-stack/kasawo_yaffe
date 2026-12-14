@@ -1,4 +1,4 @@
-// Kasawo Yaffe: interactions and motion
+// Kasawo Eyaffe: interactions and motion
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];

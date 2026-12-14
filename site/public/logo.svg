@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="256" viewBox="0 0 310 64" role="img" aria-label="Kasawo Yaffe">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="256" viewBox="0 0 330 64" role="img" aria-label="Kasawo Eyaffe">
     <defs>
         <clipPath id="ky-clip-64"><circle cx="32" cy="32" r="30"/></clipPath>
         <linearGradient id="ky-sky-64" x1="0" y1="0" x2="0" y2="1">
@@ -17,5 +17,5 @@
         <path class="ky-river" d="M4 52.5 C14 49 22 55.5 33 51.8 S52 48 61 51" fill="none" stroke="#f7f1e6" stroke-width="2.2" stroke-linecap="round"/>
     </g>
     <circle cx="32" cy="32" r="30.2" fill="none" stroke="#e0b24a" stroke-width="1.4" opacity=".7"/>
-  <text x="76" y="41" font-family="Fraunces, Georgia, serif" font-size="30" font-weight="700" fill="#1f3a2b">Kasawo <tspan fill="#8f4322" font-style="italic">Yaffe</tspan></text>
+  <text x="76" y="41" font-family="Fraunces, Georgia, serif" font-size="30" font-weight="700" fill="#1f3a2b">Kasawo <tspan fill="#8f4322" font-style="italic">Eyaffe</tspan></text>
 </svg>

@@ -13,7 +13,7 @@ class MakeAdmin extends Command
 {
     protected $signature = 'kasawo:admin {email?} {--name=}';
 
-    protected $description = 'Create a Kasawo Yaffe admin, or reset an existing admin’s password';
+    protected $description = 'Create a Kasawo Eyaffe admin, or reset an existing admin’s password';
 
     public function handle(): int
     {

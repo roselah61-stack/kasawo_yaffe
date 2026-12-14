@@ -2,17 +2,17 @@
 
 /*
 |--------------------------------------------------------------------------
-| Kasawo Yaffe site settings
+| Kasawo Eyaffe site settings
 |--------------------------------------------------------------------------
 | Contact and payment details come from .env so they never live in code.
 | Values shown as "set in .env" are placeholders until you fill them in.
 */
 
 return [
-    'name' => 'Kasawo Yaffe',
+    'name' => 'Kasawo Eyaffe',
     'tagline' => 'Discover Kasawo. Support Kasawo.',
     'phone' => env('KASAWO_PHONE', '+256 700 000 000'),
-    'email' => env('KASAWO_EMAIL', 'hello@kasawoyaffe.com'),
+    'email' => env('KASAWO_EMAIL', 'hello@kasawoeyaffe.com'),
     'whatsapp' => env('KASAWO_WHATSAPP'),
 
     'donations' => [

@@ -65,7 +65,7 @@
             <span class="eyebrow">What's on</span>
             <h2>Upcoming events</h2>
             <p class="lead">Market days, cultural celebrations and community gatherings. Organisers can post their events for free.</p>
-            <a href="mailto:{{ config('kasawo.email') }}?subject=Event%20for%20Kasawo%20Yaffe" class="btn btn-leaf">Submit an event</a>
+            <a href="mailto:{{ config('kasawo.email') }}?subject=Event%20for%20Kasawo%20Eyaffe" class="btn btn-leaf">Submit an event</a>
         </div>
         <div style="display:grid;gap:14px" data-stagger=".1">
             @forelse ($events as $event)
