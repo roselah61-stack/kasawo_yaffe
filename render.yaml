@@ -1,6 +1,7 @@
-# Render Blueprint for the Kasawo Eyaffe site, with its data in Neon Postgres (project kasawo-eyaffe, branch "main", Frankfurt).
-# In Render: New > Blueprint, pick this repository, then fill in ADMIN_EMAIL, ADMIN_PASSWORD, DB_URL and DB_URL_DIRECT.
-# Never put the Neon connection strings in this file: they hold the database password.
+# Render Blueprint for the Kasawo Eyaffe site. Data and files live in Neon (account roselah61,
+# project kasawo-eyaffe shy-rice-09476832, branch "main", Frankfurt): Postgres plus the "media" storage bucket.
+# In Render, fill in ADMIN_EMAIL, ADMIN_PASSWORD, DB_URL, DB_URL_DIRECT and the four AWS_* storage values.
+# Never put the connection strings or storage keys in this file: they are secrets.
 services:
   - type: web
     name: kasawo-yaffe
@@ -27,6 +28,18 @@ services:
         sync: false             # Neon "main" branch, POOLED connection string (host contains -pooler)
       - key: DB_URL_DIRECT
         sync: false             # Neon "main" branch, DIRECT connection string (no -pooler), used for migrations
+      - key: MEDIA_DISK
+        value: neon             # uploads go to Neon Object Storage, so they survive restarts
+      - key: MEDIA_BUCKET
+        value: media
+      - key: AWS_ACCESS_KEY_ID
+        sync: false             # Neon "main" branch storage key (Neon console > Storage, or `neon env pull`)
+      - key: AWS_SECRET_ACCESS_KEY
+        sync: false
+      - key: AWS_ENDPOINT_URL_S3
+        sync: false             # https://<main branch id>.storage....neon.tech
+      - key: AWS_REGION
+        value: eu-central-1
       - key: SESSION_DRIVER
         value: database         # sessions survive restarts
       - key: CACHE_STORE

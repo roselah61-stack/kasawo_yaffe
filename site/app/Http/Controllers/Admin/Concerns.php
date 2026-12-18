@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers\Admin;
 
+use App\Support\Media;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Storage;
 use Symfony\Component\HttpFoundation\StreamedResponse;
@@ -15,10 +16,10 @@ trait Concerns
             return $old;
         }
         if ($old && ! str_starts_with($old, 'images/')) {
-            Storage::disk('public')->delete($old);
+            Storage::disk(Media::disk())->delete($old);
         }
 
-        return $request->file($field)->store($dir, 'public');
+        return $request->file($field)->store($dir, Media::disk());
     }
 
     protected function csv(string $filename, array $header, iterable $rows): StreamedResponse

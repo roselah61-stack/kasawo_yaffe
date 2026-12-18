@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers\Admin;
 
+use App\Support\Media;
 use App\Http\Controllers\Controller;
 use App\Models\Business;
 use App\Models\Category;
@@ -101,7 +102,7 @@ class BusinessController extends Controller
     {
         foreach (array_filter([$business->image, ...($business->gallery ?? [])]) as $path) {
             if (! str_starts_with($path, 'images/')) {
-                Storage::disk('public')->delete($path);
+                Storage::disk(Media::disk())->delete($path);
             }
         }
         $business->delete();

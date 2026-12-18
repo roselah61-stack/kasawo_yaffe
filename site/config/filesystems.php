@@ -47,6 +47,22 @@ return [
             'report' => false,
         ],
 
+        // Neon Object Storage (S3-compatible, branches with the database). Neon supplies the AWS_* variables;
+        // the bucket is public_read, so files are served straight from the branch's storage endpoint.
+        'neon' => [
+            'driver' => 's3',
+            'key' => env('AWS_ACCESS_KEY_ID'),
+            'secret' => env('AWS_SECRET_ACCESS_KEY'),
+            'region' => env('AWS_REGION', env('AWS_DEFAULT_REGION', 'eu-central-1')),
+            'bucket' => env('MEDIA_BUCKET', 'media'),
+            'endpoint' => env('AWS_ENDPOINT_URL_S3'),
+            'url' => env('MEDIA_URL', rtrim((string) env('AWS_ENDPOINT_URL_S3'), '/').'/'.env('MEDIA_BUCKET', 'media')),
+            'use_path_style_endpoint' => true, // Neon requires path-style addressing
+            // No 'visibility' here: Neon sets access per bucket and rejects per-object ACL headers (501).
+            'throw' => false,
+            'report' => true,
+        ],
+
         's3' => [
             'driver' => 's3',
             'key' => env('AWS_ACCESS_KEY_ID'),

@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Support\Media;
 use App\Models\Business;
 use App\Models\Category;
 use Illuminate\Http\RedirectResponse;
@@ -83,7 +84,7 @@ class MarketplaceController extends Controller
             'description.min' => 'Tell customers a little more, at least 20 characters.',
         ]);
 
-        $paths = collect($request->file('photos', []))->map(fn ($f) => $f->store('businesses', 'public'))->all();
+        $paths = collect($request->file('photos', []))->map(fn ($f) => $f->store('businesses', Media::disk()))->all();
 
         Business::create([
             ...collect($data)->except(['photos', 'website'])->all(),

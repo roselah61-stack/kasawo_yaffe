@@ -15,6 +15,10 @@ return [
     'email' => env('KASAWO_EMAIL', 'hello@kasawoeyaffe.com'),
     'whatsapp' => env('KASAWO_WHATSAPP'),
 
+    // Where uploaded photos and archive files are stored: "public" (this server's disk, lost on Render
+    // restarts) or "neon" (Neon Object Storage, permanent). See config/filesystems.php.
+    'media_disk' => env('MEDIA_DISK', 'public'),
+
     'donations' => [
         'goal' => (int) env('DONATION_GOAL', 25_000_000), // UGX, this year
         'raised_offset' => (int) env('DONATION_RAISED_OFFSET', 0), // gifts received offline before the site
