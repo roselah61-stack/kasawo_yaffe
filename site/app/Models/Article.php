@@ -2,12 +2,15 @@
 
 namespace App\Models;
 
+use App\Models\Concerns\HasArchiveLinks;
 use App\Support\Media;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 
 class Article extends Model
 {
+    use HasArchiveLinks; // media(), sources() and tags()
+
     protected $fillable = ['title', 'slug', 'topic', 'excerpt', 'body', 'image', 'author', 'read_minutes', 'is_featured', 'published_at'];
 
     protected function casts(): array
